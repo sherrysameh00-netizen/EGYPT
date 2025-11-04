@@ -1,0 +1,42 @@
+body{
+    background-image:url('egypt-header.jpg');
+}
+nav ul li{
+list-style-type: none;
+display: inline-block;
+margin: 10 px;
+color: brown;
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(124, 88, 5);
+}
+nav{
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    border-color: brown;
+    background-color:rgb(237, 176, 106);
+    border-style: groove;
+}
+nav ul li{
+    margin-left: 50px;
+}
+#home{
+    font-family:papyrus ,serif;
+}
+#TITLE{
+    font-family:papyrus ,serif;
+}
+#nv2{
+    border-radius: 40px;
+    border-color: brown;
+    background-color: rgba(255, 222, 173, 0.575);
+    opacity: 10;
+}
+#nv2 ol li a{
+    text-decoration: wavy;
+    color: rgb(174, 75, 30);
+}
+#omkalthum{
+    display: block;
+}
